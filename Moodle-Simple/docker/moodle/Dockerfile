@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM rockylinux/rockylinux:9.8.20260525.0 AS base
+FROM rockylinux/rockylinux:9.9.20261112.0 AS base
 
 RUN dnf -y update \
  && dnf -y install 'dnf-command(config-manager)' \
@@ -21,7 +21,7 @@ RUN dnf -y install ${REMI_URL} \
  && dnf clean all
 
 ARG PHP_VERSION=8.4
-ARG PHP_MIN_PATCH=8.4.28
+ARG PHP_MIN_PATCH=8.4.29
 RUN dnf -y module reset php \
  && dnf -y module install php:remi-${PHP_VERSION} \
  && dnf -y install \

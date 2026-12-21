@@ -31,30 +31,24 @@ target "moodle" {
   matrix = {
     item = [
       {
-        version = "5.3.1"
+        version = "5.3.2"
         php = "8.4"
-        php_min_patch = "8.4.28"
+        php_min_patch = "8.4.29"
       },
       {
-        version = "5.2.5"
+        version = "5.2.6"
         php = "8.4"
-        php_min_patch = "8.4.28"
+        php_min_patch = "8.4.29"
       },
       {
-        version = "5.1.9"
+        version = "5.1.10"
         php = "8.4"
-        php_min_patch = "8.4.28"
+        php_min_patch = "8.4.29"
       },
       {
-        version = "5.0.12"
-        php = "8.4"
-        php_min_patch = "8.4.28"
-        target = "v4"
-      },
-      {
-        version = "4.5.16"
+        version = "4.5.17"
         php = "8.3"
-        php_min_patch = "8.3.37"
+        php_min_patch = "8.3.38"
         target = "v4"
       },
     ]

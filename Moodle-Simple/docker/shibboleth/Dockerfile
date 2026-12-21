@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM rockylinux/rockylinux:9.8.20260525.0 AS base
+FROM rockylinux/rockylinux:9.9.20261112.0 AS base
 
 RUN dnf -y update \
  && dnf -y install httpd mod_ssl which \
@@ -18,8 +18,8 @@ RUN curl 'https://shibboleth.net/cgi-bin/sp_repo.cgi?platform=rockylinux9' \
 
 RUN curl 'https://meatwiki.nii.ac.jp/confluence/download/attachments/12158175/attribute-map-template.xml?version=7&modificationDate=1563426445000&api=v2&download=true' \
       -L -o /etc/shibboleth/attribute-map.xml \
- && curl 'https://meatwiki.nii.ac.jp/confluence/download/attachments/12158175/attribute-policy-template.xml?version=4&modificationDate=1563426433000&api=v2&download=true' \
-      -L -o /etc/shibboleth/policy-map.xml
+ && curl 'https://meatwiki.nii.ac.jp/confluence/download/attachments/12158175/attribute-policy-template.xml?version=5&api=v2&download=true' \
+      -L -o /etc/shibboleth/attribute-policy.xml
 
 RUN dnf -y install epel-release 'dnf-command(config-manager)' \
  && dnf -y install supervisor \

@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM rockylinux/rockylinux:9.8.20260525.0
+FROM rockylinux/rockylinux:9.9.20261112.0
 
 ENV container=docker
 # hadolint ignore=DL3003,SC2086
